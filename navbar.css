@@ -11,7 +11,7 @@ section#navbar-top nav a.btn.active,section#navbar-top nav a.btn:hover {color:#f
 @media (min-width:576px) { section#navbar-top nav a.nav-link {font-size:22px;font-weight:400;} section#navbar-top nav a.btn {font-size:22px;font-weight:400;} }
 @media (min-width:768px) { section#navbar-top nav a.nav-link {font-size:27px;} section#navbar-top nav a.btn {font-size:27px;} }
 
-section#prefooter{color:#000000;background-color:#ffc107;text-align:center;padding:40px 0 72px;}
+section#prefooter{color:#212529;background-color:#ffc107;text-align:center;padding:40px 0 72px;}
 @media (max-width:575.98px) { section#prefooter h3{font-size:20px;} section#prefooter h4{font-size:15px;} }
 @media (min-width:576px) { section#prefooter h3{font-size:28px;} section#prefooter h4{font-size:24px;} }
 @media (min-width:768px) { section#prefooter h3{font-size:38px;} section#prefooter h4{font-size:34px;} }
